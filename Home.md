@@ -3,3 +3,5 @@
 ## 使い方
 
 あなたの名前を入力して、診断するボタン、またはenterキーを押してください。
+
+[こちらのリンクから遊べます!](https://yuu-01885.github.io/assessment/assessment.html)
