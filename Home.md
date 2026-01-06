@@ -5,3 +5,6 @@
 あなたの名前を入力して、診断するボタン、またはenterキーを押してください。
 
 [こちらのリンクから遊べます!](https://yuu-01885.github.io/assessment/assessment.html)
+
+## 診断結果の一覧
+[こちら](Results)
