@@ -6,5 +6,5 @@
 
 [こちらのリンクから遊べます!](https://yuu-01885.github.io/assessment/assessment.html)
 
-### 診断結果
+### 診断結果 一覧
 [こちら](Results)
